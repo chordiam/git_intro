@@ -1,1 +1,2 @@
 Manasi Chordia
+chordiam@oregonstate.edu
